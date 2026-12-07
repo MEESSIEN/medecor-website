@@ -819,8 +819,10 @@
         btn.textContent = 'Sent';
       } else { throw new Error('fail'); }
     }).catch(function () {
-      st.innerHTML = 'Sorry, that did not go through. Please email us at <a href="mailto:medecor7@gmail.com">medecor7@gmail.com</a> or DM us on Instagram.';
+      var body = ['Name: ' + data.Name, 'Email: ' + data.Email, 'Phone: ' + data.Phone, 'Event type: ' + type, 'Event date: ' + data['Event date'], 'Location: ' + data.Location, '', data.Message].join('\n');
+      st.innerHTML = 'Our form is busy right now, so we opened your email app with your request filled in. Just tap send, or email <a href="mailto:medecor7@gmail.com">medecor7@gmail.com</a>.';
       btn.disabled = false; btn.textContent = 'Send request';
+      window.location.href = 'mailto:medecor7@gmail.com?subject=' + encodeURIComponent(data._subject) + '&body=' + encodeURIComponent(body);
     });
   });
 </script>
