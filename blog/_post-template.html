@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="ONE-SENTENCE SUMMARY OF THE POST." />
+<link rel="icon" href="data:," />
+<title>POST TITLE — M.E Decor Blog</title>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-H0ZPJGP5VD"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-H0ZPJGP5VD');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/blog/blog.css" />
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="/">M.E <span>Decor</span><small>and Events Planning</small></a>
+    <nav class="main" aria-label="Main">
+      <a href="/">Home</a>
+      <a href="/#services">Services</a>
+      <a href="/#gallery">Gallery</a>
+      <a href="/blog/">Blog</a>
+      <a href="/#shop">Shop</a>
+      <a href="/#book">Book</a>
+    </nav>
+    <a class="btn btn-wine btn-top" href="/#book">Book your date</a>
+  </div>
+</header>
+
+<!--
+  HOW TO ADD A NEW POST
+  1. Copy this file and rename it, e.g. blog/my-new-post.html (lowercase, dashes, no spaces).
+  2. Put photos in blog/img/ (JPG, about 900px wide).
+  3. Replace everything in CAPITALS below.
+  4. On blog/index.html, copy one <article class="post-card"> block, paste it at the top of the list, and update the link, image, date, title and short excerpt.
+-->
+<main>
+  <article class="wrap narrow post">
+    <a class="back" href="/blog/">← Back to the blog</a>
+    <p class="kicker" style="margin-top:14px">CATEGORY</p>
+    <h1>POST TITLE</h1>
+    <span class="date">MONTH DAY, YEAR · by Mabel, M.E Decor</span>
+
+    <figure>
+      <img src="/blog/img/PHOTO.jpg" alt="DESCRIBE THE PHOTO" />
+      <figcaption>PHOTO CAPTION</figcaption>
+    </figure>
+
+    <p>FIRST PARAGRAPH.</p>
+    <p>SECOND PARAGRAPH.</p>
+
+    <h2>SUBHEADING</h2>
+    <p>MORE TEXT.</p>
+
+      <div class="cta">
+        <p><strong>Want a wreath, tree or Christmas backdrop styled for your home, church or business?</strong> DM me on Instagram <a href="https://www.instagram.com/brillberrie" target="_blank" rel="noopener">@brillberrie</a> or email <a href="mailto:medecor7@gmail.com">medecor7@gmail.com</a> to book a consultation. Serving Richmond, Sugar Land, Rosenberg, Katy &amp; Houston.</p>
+        <a class="btn btn-wine" href="/#book">Book your date</a>
+      </div>
+
+    <a class="back" href="/blog/">← Back to the blog</a>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap cols">
+    <div>
+      <strong style="color:var(--ink)">M.E Decor and Events Planning</strong><br />
+      Balloon artist &amp; event decor · Richmond, TX<br />
+      medecorandeventplanning.com
+    </div>
+    <nav aria-label="Footer">
+      <a href="/">Home</a>
+      <a href="/blog/">Blog</a>
+      <a href="/#shop">Shop</a>
+      <a href="/#book">Book</a>
+      <a href="https://www.facebook.com/305835870111888" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://www.instagram.com/brillberrie" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://youtube.com/@m.edecor6735" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://www.etsy.com/shop/Brillberrie" target="_blank" rel="noopener">Etsy</a>
+    </nav>
+    <div>© <span id="yr"></span> M.E Decor</div>
+  </div>
+</footer>
+<script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
+</body>
+</html>
